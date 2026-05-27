@@ -1,0 +1,6 @@
+@RecipeNest.API_HostAddress = http://localhost:5003
+
+GET {{RecipeNest.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
